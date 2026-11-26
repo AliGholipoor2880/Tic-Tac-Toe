@@ -42,7 +42,7 @@ The game includes turn management, player score tracking, winner detection, draw
 This project is a learning project focused on practicing JavaScript logic, array methods, DOM manipulation, and interactive UI development.
 
 ## Live Demo
-[Play Dooz Game]()
+[Play Dooz Game](https://aligholipoor2880.github.io/Tic-Tac-Toe/)
 
 ## Developer
 Ali Gholipoor
@@ -93,6 +93,6 @@ Ali Gholipoor
 این پروژه با هدف یادگیری و تمرین منطق برنامه‌نویسی JavaScript، متدهای آرایه، کار با DOM و ساخت رابط کاربری تعاملی توسعه داده شده است.
 
 ## دموی آنلاین
-[Play Dooz Game]()
+[Play Dooz Game](https://aligholipoor2880.github.io/Tic-Tac-Toe/)
 ## توسعه‌دهنده
 علی قلی‌پور
