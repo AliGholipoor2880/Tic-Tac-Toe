@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dooz Game</title>
+    <link rel="stylesheet" href="assets/libs/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="main">
+        <div class="alertNobat">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div id="alertNobatconter">
+                            <p id="conterX"></p>
+                            <p id="alamNobat"></p>
+                            <p id="conterO"></p> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="boxgame">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-9">
+                        <div class="btnCont">
+                            <div class="container">
+                                <div class="row g-3 justify-content-center">
+                                    <div class="col-4">
+                                        <button type="button" name="3" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="2" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="1" class="btn"></button>
+                                    </div>
+                                </div>
+                                <div class="row g-3 justify-content-center">
+                                    <div class="col-4">
+                                        <button type="button" name="6" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="5" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="4" class="btn"></button>
+                                    </div>
+                                </div>
+                                <div class="row g-3 justify-content-center">
+                                    <div class="col-4">
+                                        <button type="button" name="9" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="8" class="btn"></button>
+                                    </div>
+                                    <div class="col-4">
+                                        <button type="button" name="7" class="btn"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal" id="modal">
+                <div class="modal-content">
+
+                    <h2 id="bab">Tic-Tac-Toe</h2>
+                    <p>Do you want to play?</p>
+
+                    <button onclick="startGame()" id="confirmModal">Play</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/JavaScript.js"></script>    
+</body>
+</html>
